@@ -1,0 +1,12 @@
+MONTE HOREB FM - APP ANDROID STUDIO
+
+1. Descomprimi el ZIP.
+2. Abri Android Studio > Open > elegi la carpeta MonteHorebFM_AndroidStudio.
+3. Espera que termine de cargar (Gradle Sync).
+4. Menu Build > Build App Bundle(s) / APK(s) > Build APK(s).
+5. Cuando termine, toca "locate" y ahi esta tu APK: app-debug.apk
+6. Pasala al celular e instalala.
+
+La radio sigue sonando con la pantalla apagada porque usa un
+servicio en primer plano (foreground service), igual que las
+apps de radio profesionales. Muestra notificacion con boton Detener.

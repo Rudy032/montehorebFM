@@ -1,0 +1,15 @@
+CREAR LA APK SIN ANDROID STUDIO (gratis, en internet)
+
+1. Entra a github.com y crea una cuenta gratis.
+2. Toca el boton + arriba a la derecha > New repository.
+3. Nombre: MonteHorebFM  |  Dejalo en Public  |  Create repository.
+4. En la pagina del repositorio toca "uploading an existing file".
+5. Descomprimi este ZIP y arrastra TODO lo de adentro de la carpeta
+   MonteHorebFM_AndroidStudio (incluida la carpeta .github).
+   Ojo: si no se ve .github, activa "ver archivos ocultos" en Windows.
+6. Abajo toca Commit changes.
+7. Toca la pestaña Actions arriba. Va a aparecer
+   "Crear APK Monte Horeb FM" trabajando. Espera 3 a 6 minutos.
+8. Cuando salga el tilde verde, toca ese trabajo y abajo
+   descarga MonteHorebFM-APK. Adentro esta tu APK.
+9. Pasala al celular e instalala.
